@@ -1,2 +1,2 @@
 # MyProject
-Repository bari dari PC lokal
+Repository baru dari PC lokal
